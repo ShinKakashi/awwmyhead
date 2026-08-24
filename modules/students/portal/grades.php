@@ -41,6 +41,9 @@ if (count($grades) > 0) {
 $passed = 0;
 foreach ($grades as $g) { if ($g['final_grade'] >= 75) $passed++; }
 
+// AI Tutorial Recommender - warning popup + YouTube tutorials for failed subjects
+require_once '../../../includes/tutorial_ai.php';
+
 $page_title = 'My Grades';
 ?>
 <!DOCTYPE html>
@@ -259,5 +262,7 @@ window.addEventListener('resize', function() {
     }
 });
 </script>
+
+<?php aiMaybeRenderTutorialWarning($grades); ?>
 </body>
 </html>

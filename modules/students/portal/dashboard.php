@@ -308,5 +308,11 @@ window.addEventListener('resize', function() {
     }
 });
 </script>
+
+<?php
+// AI Tutorial Recommender - warning popup + YouTube tutorials for failed subjects
+require_once '../../../includes/tutorial_ai.php';
+aiMaybeRenderTutorialWarning($grades);
+?>
 </body>
 </html>

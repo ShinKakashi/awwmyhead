@@ -3,13 +3,14 @@
 // Database configuration and connection
 
 if (!defined('BASE_URL')) {
-    define('BASE_URL', '/watdahel/');
+    define('BASE_URL', '/wowahh/');
 }
 
-$host = 'sql212.infinityfree.com';
+// Local XAMPP database (change these back when deploying to InfinityFree)
+$host = 'localhost';
 $dbname = 'egradepro';
-$username = 'if0_42712499';
-$password = 'Imdeldsecondary';
+$username = 'root';
+$password = '';
 
 try {
     $db = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $username, $password);
